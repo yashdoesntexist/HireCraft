@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>9182ac0d-9d29-49a6-8415-929eb3bc3c2e</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HireCraft.ApiService\HireCraft.ApiService.csproj" />
+    <ProjectReference Include="..\HireCraft.Web\HireCraft.Web.csproj" />
+  </ItemGroup>
+
+</Project>
